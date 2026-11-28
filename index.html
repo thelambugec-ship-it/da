@@ -1898,13 +1898,14 @@
   </div>
 </section>
     
+
 <!-- DATA DETECTIVES PROJECT SECTION -->
 <section id="data-detectives" class="dd-section">
   <style>
     .dd-section {
       padding: 85px 8%;
-      background: linear-gradient(135deg, #101b2b, #172b3c);
-      color: #f4f7fa;
+      background: linear-gradient(135deg, #F7F3EA, #EEE7D9);
+      color: #34443D;
       font-family: inherit;
     }
 
@@ -1914,7 +1915,7 @@
     }
 
     .dd-eyebrow {
-      color: #8ed8c3;
+      color: #789586;
       text-transform: uppercase;
       letter-spacing: 3px;
       font-size: 12px;
@@ -1924,32 +1925,34 @@
     .dd-section h2 {
       font-size: clamp(30px, 5vw, 44px);
       margin: 12px 0;
-      color: #ffffff;
+      color: #34443D;
     }
 
     .dd-intro {
-      max-width: 720px;
-      color: #c1ceda;
+      max-width: 760px;
+      color: #69766D;
       line-height: 1.8;
       margin-bottom: 35px;
     }
 
     .dd-project {
-      border: 1px solid rgba(142, 216, 195, .3);
-      background: rgba(255, 255, 255, .06);
+      border: 1px solid #DED6C7;
+      background: rgba(255, 252, 246, .75);
       border-radius: 20px;
       padding: 30px;
       margin-bottom: 28px;
+      box-shadow: 0 8px 24px rgba(76, 68, 49, .05);
     }
 
     .dd-project h3 {
-      color: #9ce3cf;
+      color: #526F60;
       font-size: 23px;
       margin: 8px 0 12px;
     }
 
-    .dd-project p {
-      color: #d0dbe4;
+    .dd-project p,
+    .dd-card p {
+      color: #69766D;
       line-height: 1.75;
     }
 
@@ -1957,8 +1960,8 @@
       display: inline-block;
       padding: 6px 12px;
       border-radius: 30px;
-      background: rgba(142, 216, 195, .13);
-      color: #a8ead8;
+      background: #E5EDE5;
+      color: #587362;
       font-size: 12px;
       margin: 4px 5px 4px 0;
     }
@@ -1973,8 +1976,18 @@
     .dd-card {
       padding: 24px;
       border-radius: 16px;
-      background: rgba(255, 255, 255, .07);
-      border: 1px solid rgba(255, 255, 255, .12);
+      background: #FFFCF6;
+      border: 1px solid #E5DED1;
+      box-shadow: 0 6px 20px rgba(76, 68, 49, .06);
+      display: flex;
+      flex-direction: column;
+      transition: .25s ease;
+    }
+
+    .dd-card:hover {
+      transform: translateY(-5px);
+      border-color: #A9BDAE;
+      box-shadow: 0 12px 26px rgba(76, 68, 49, .10);
     }
 
     .dd-card .dd-icon {
@@ -1982,23 +1995,24 @@
     }
 
     .dd-card h4 {
-      color: #ffffff;
+      color: #34443D;
       margin: 12px 0 8px;
       font-size: 18px;
     }
 
     .dd-card p {
       font-size: 14px;
-      min-height: 50px;
+      flex-grow: 1;
     }
 
     .dd-link {
       display: inline-block;
+      align-self: flex-start;
       margin-top: 12px;
       padding: 11px 17px;
       border-radius: 9px;
-      background: #91ddc6;
-      color: #102333 !important;
+      background: #91AD9B;
+      color: #24372D !important;
       text-decoration: none;
       font-weight: 700;
       font-size: 14px;
@@ -2006,78 +2020,112 @@
     }
 
     .dd-link:hover {
-      background: #ffffff;
+      background: #6F907C;
+      color: #FFFFFF !important;
       transform: translateY(-2px);
     }
 
     .dd-footer {
       margin-top: 25px;
-      color: #9fb2c2;
+      color: #7C867D;
       font-size: 13px;
       line-height: 1.7;
+    }
+
+    @media (max-width: 600px) {
+      .dd-section {
+        padding: 60px 6%;
+      }
+
+      .dd-project {
+        padding: 22px;
+      }
     }
   </style>
 
   <div class="dd-container">
-    <div class="dd-eyebrow">Data Analysis • Investigation • Problem Solving</div>
+
+    <div class="dd-eyebrow">
+      Data Analysis • Investigation • Problem Solving
+    </div>
 
     <h2>Data Detectives Project</h2>
 
     <p class="dd-intro">
       Exploring the world of data through investigation, critical thinking
-      and analytical tools. This project focuses on examining resource
-      allocation records, improving data quality and discovering meaningful
-      patterns through data analysis.
+      and analytical tools. This ongoing project combines data analysis,
+      data cleaning, statistical exploration, cryptography and interactive
+      application development to uncover meaningful insights and solve
+      complex problems using evidence-based approaches.
     </p>
 
     <div class="dd-project">
-      <span class="dd-tag">Assignment 01</span>
-      <span class="dd-tag">Allocation Report</span>
-      <span class="dd-tag">2075 • TGF Investigation</span>
+      <span class="dd-tag">Data Analytics</span>
+      <span class="dd-tag">Interactive Tools</span>
+      <span class="dd-tag">Digital Investigation</span>
 
-      <h3>Annual Resource Allocation Review</h3>
+      <h3>Turning Data into Discoveries</h3>
 
       <p>
-        The objective of this assignment is to investigate resource allocation
-        records, review data quality, apply descriptive statistics, create
-        visualisations and communicate findings supported by evidence.
+        From exploring and analysing datasets to investigating encrypted
+        communications, this project demonstrates practical applications
+        of analytical thinking, problem-solving and programming. Custom-built
+        browser-based tools support data exploration, statistical analysis,
+        encryption and decryption, and visual interpretation of information.
       </p>
-
-      <p><strong>Key areas of work:</strong></p>
 
       <span class="dd-tag">CSV Data Processing</span>
       <span class="dd-tag">Data Cleaning</span>
       <span class="dd-tag">Descriptive Statistics</span>
-      <span class="dd-tag">Outlier Analysis</span>
       <span class="dd-tag">Data Visualisation</span>
-      <span class="dd-tag">Research Questions</span>
+      <span class="dd-tag">Cryptography</span>
+      <span class="dd-tag">HTML & JavaScript</span>
     </div>
 
     <div class="dd-cards">
 
+      <!-- ANALYSIS WORKBENCH -->
       <div class="dd-card">
         <div class="dd-icon">🔍</div>
-        <h4>Analysis Workbench</h4>
+        <h4>Data Analysis Workbench</h4>
         <p>
-          An interactive HTML tool for uploading, exploring, cleaning
-          and analysing resource allocation datasets.
+          An interactive analytical workspace for uploading, exploring,
+          cleaning and analysing datasets. Includes statistical summaries,
+          data quality checks, outlier detection and visualisations to
+          support evidence-based decision-making.
         </p>
         <a class="dd-link"
-           href="https://thelambugec-ship-it.github.io/da/data_detectives_analysis_workbench_improved%20%282%29.html?utm_source=chatgpt.com"
+           href="https://thelambugec-ship-it.github.io/da/data_detectives_analysis_workbench_improved%20%282%29.html"
            target="_blank" rel="noopener noreferrer">
-          Open analysis tool →
-        </a>
-      </div>
-  
+          Explore Analysis Tool →
         </a>
       </div>
 
+      <!-- CIPHER ANALYSIS TOOL -->
+      <div class="dd-card">
+        <div class="dd-icon">🔐</div>
+        <h4>Cipher Analysis Tool</h4>
+        <p>
+          An interactive encryption and decryption tool supporting
+          Vigenère, AES-256-GCM and additional cipher techniques.
+          Designed to process text and CSV files, preserve message
+          records and visualise letter-frequency patterns.
+        </p>
+        <a class="dd-link"
+           href="YOUR-ASSIGNMENT-3-TOOL-LINK"
+           target="_blank" rel="noopener noreferrer">
+          Explore Cipher Tool →
+        </a>
+      </div>
+
+      <!-- PROJECT FILES -->
       <div class="dd-card">
         <div class="dd-icon">📁</div>
         <h4>Project Files & Research</h4>
         <p>
-          Access the Google Drive project folder containing assignment
-          materials, datasets, reports and investigation documentation.
+          Access the central project collection containing research
+          materials, datasets, assignment documents, reports and
+          supporting investigation resources.
         </p>
         <a class="dd-link"
            href="https://drive.google.com/drive/folders/1CIGezy4fSQN3XmHCd9NIcOdeSlp-MmV_?usp=sharing"
@@ -2089,9 +2137,10 @@
     </div>
 
     <p class="dd-footer">
-      A continuing data analysis project. Tools and project materials
-      will be developed and updated across future assignments.
+      A continuing journey of data exploration, digital investigation
+      and practical problem-solving through technology.
     </p>
+
   </div>
 </section>
 <!-- END DATA DETECTIVES PROJECT SECTION -->
